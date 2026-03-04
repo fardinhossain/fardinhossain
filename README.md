@@ -52,11 +52,7 @@ My interests include **software engineering, full-stack development, AI integrat
 
 ---
 
-# 📊 GitHub Statistics
 
-![Fardin's GitHub stats](https://github-readme-stats.vercel.app/api?username=fardinhossain&show_icons=true&theme=tokyonight)
-
----
 
 # 🔥 GitHub Streak
 
@@ -64,17 +60,8 @@ My interests include **software engineering, full-stack development, AI integrat
 
 ---
 
-# 📈 Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fardinhossain&layout=compact&theme=tokyonight)
 
----
-
-# 🐍 Contribution Snake
-
-![snake gif](https://github.com/fardinhossain/fardinhossain/blob/output/github-contribution-grid-snake.svg)
-
----
 
 # 📌 Pinned Projects
 
