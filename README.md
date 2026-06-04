@@ -52,17 +52,6 @@ My interests include **software engineering, full-stack development, AI integrat
 
 ---
 
-
-
-# 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=fardinhossain&theme=tokyonight)
-
----
-
-
-
-
 # 📌 Pinned Projects
 
 ### 🚀 AI Projects
