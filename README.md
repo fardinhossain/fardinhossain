@@ -55,7 +55,7 @@ My interests include **software engineering, full-stack development, AI integrat
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=fardinhossain&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=fardinhossain&theme=tokyonight" />
 </p>
 
 <p align="center">
