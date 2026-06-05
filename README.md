@@ -55,12 +55,7 @@ My interests include **software engineering, full-stack development, AI integrat
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fardinhossain&show_icons=true&theme=tokyonight" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=fardinhossain&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fardinhossain&layout=compact&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=fardinhossain&theme=tokyonight" />
 </p>
 
 <p align="center">
